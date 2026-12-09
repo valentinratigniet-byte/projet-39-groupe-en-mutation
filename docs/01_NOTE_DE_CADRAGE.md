@@ -75,7 +75,7 @@ R = réalise, A = approuve, C = consulté, I = informé.
 | Vague 2 : Démo Logistique | mars | idem, statut « Encaissée » transmis |
 | Vague 3 : Démo Distribution (EDI, portail public) | mars | idem, fin du PDF par mail |
 
-Les vagues commencent par la société qui a le moins de canaux. Le détail figure dans [05_DEPLOIEMENT.md](05_DEPLOIEMENT.md).
+Les vagues commencent par la société qui a le moins de canaux. Le détail figure dans [08_DEPLOIEMENT.md](08_DEPLOIEMENT.md).
 
 ## Risques
 
@@ -87,6 +87,16 @@ Les vagues commencent par la société qui a le moins de canaux. Le détail figu
 | Coupure : facture intragroupe reçue après la clôture | moyenne (constaté) | écart de rapprochement | contrôle C3 et provision pour facture non parvenue |
 | Double envoi pendant la transition (PDF et plateforme) | moyenne (constaté : 1 cas) | double paiement ou double déclaration | contrôle F7, un seul canal par client et par vague |
 | Indisponibilité de la plateforme au démarrage | faible | retard de facturation | procédure dégradée du guide DGFiP (juillet 2026) |
+
+## Propositions à la DAF, au-delà de la demande
+
+| # | Proposition | Gain attendu | Coût |
+|---|---|---|---|
+| P1 | Se servir de l'e-reporting d'acquisition comme **contrôle de coupure** : toute facture de la filiale déclarée sans être comptabilisée est signalée avant la clôture | la facture INV-U-1106 (12 710,70 EUR) aurait été provisionnée dès J+1 | nul : même source que C3 |
+| P2 | **Contrôler les factures avant le dépôt**, pas après un rejet (D9) | les 18 factures incomplètes de novembre corrigées avant l'envoi, sans aller-retour ni retard d'encaissement | contrôles déjà écrits |
+| P3 | Faire de la **table de correspondance** un référentiel versionné, au lieu de laisser chaque mois ses corrections dans un tableur | une décision prise une fois s'applique tous les mois | 1 jour de DSI (EV6) |
+| P4 | Commencer la bascule par **Démo Services**, la société la plus simple, et pas par la mère | une première vague qui réussit, et un retour d'expérience pour les deux suivantes | aucun |
+| P5 | Étudier l'**option pour l'assujetti unique à la TVA** entre les sociétés françaises | les flux entre membres sortiraient en principe du champ de la TVA (CGI art. 256 C), donc de la facture électronique | étude fiscale, à confier au fiscaliste |
 
 ## Sources
 

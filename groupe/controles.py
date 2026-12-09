@@ -1,4 +1,4 @@
-"""Contrôles et traitements du mois (spécifications docs/04_SPECIFICATIONS.md, règles RG1 à RG9).
+"""Contrôles et traitements du mois (spécifications docs/06_SPECIFICATIONS.md, règles RG1 à RG9).
 
 Partie A, filiale britannique : correspondance des comptes (RG1), conversion IAS 21 (RG2, RG3) avec écart de
 conversion décomposé, rapprochements intragroupe (RG4).
@@ -32,6 +32,39 @@ def lire(chemin):
 def balance_uk(jour: date) -> dict:
     return {r["nominal_code"]: round(float(r["debit_gbp"]) - float(r["credit_gbp"]), 2)
             for r in lire(DONNEES / "filiale_uk" / f"trial_balance_{jour.isoformat()}.csv")}
+
+
+# --- Contrats de données (docs/07_DONNEES_FINANCIERES.md) ------------------------------------------------------
+
+CONTRATS = {  # fichier (motif) : colonnes attendues, dans l'ordre
+    "filiale_uk/trial_balance_*.csv": ["nominal_code", "name", "debit_gbp", "credit_gbp"],
+    "intragroupe/U_factures_vers_A_*.csv": ["invoice_ref", "invoice_date", "amount_gbp"],
+    "intragroupe/A_FEC_extrait_*.csv": ["JournalCode", "JournalLib", "EcritureNum", "EcritureDate", "CompteNum",
+                                        "CompteLib", "CompAuxNum", "CompAuxLib", "PieceRef", "PieceDate",
+                                        "EcritureLib", "Debit", "Credit", "EcritureLet", "DateLet", "ValidDate",
+                                        "Montantdevise", "Idevise"],
+    "intragroupe/M_frais_siege_vers_U_*.csv": ["piece", "date", "montant_eur", "comptabilise_par_U_gbp"],
+    "factures/factures_emises_*.csv": None,  # colonnes = groupe.generer.COLONNES_FACTURES
+    "bce/eur_gbp_quotidien.csv": ["date", "gbp_pour_1_eur"],
+    "factures/factures_recues_etranger_*.csv": ["numero", "societe", "fournisseur", "fournisseur_pays", "date",
+                                                "montant", "devise", "intragroupe"],
+}
+
+
+def verifier_contrats():
+    """Refuse un fichier dont les colonnes ne sont pas celles du contrat, ou un mois incomplet (fichier absent)."""
+    from groupe.generer import COLONNES_FACTURES
+    erreurs = []
+    for motif, colonnes in CONTRATS.items():
+        fichiers = sorted(DONNEES.glob(motif))
+        if not fichiers:
+            erreurs.append(f"{motif} : aucun fichier")
+        for f in fichiers:
+            with open(f, encoding="utf-8") as h:
+                entete = h.readline().strip().split(",")
+            if entete != (colonnes or COLONNES_FACTURES):
+                erreurs.append(f"{f.name} : colonnes {entete}")
+    return erreurs
 
 
 # --- A. Filiale britannique ------------------------------------------------------------------------------------
@@ -202,6 +235,9 @@ def e_reporting(detail):
 # --- Orchestration --------------------------------------------------------------------------------------------
 
 def executer():
+    erreurs = verifier_contrats()
+    if erreurs:
+        raise ValueError("contrat de données non respecté : " + " ; ".join(erreurs))
     lignes, conv = convertir()
     ctrl = controles_uk(lignes, conv)
     rappro, anomalies_ig, _ = rapprochements(conv)

@@ -107,7 +107,7 @@ def construire(nom, titre, couloirs, noeuds, flux, notes, sortie):
     print(sortie, len(noeuds), "éléments,", len(flux), "flux")
 
 
-# Les tâches « serviceTask » sont celles que la spécification automatise (docs/04_SPECIFICATIONS.md) ;
+# Les tâches « serviceTask » sont celles que la spécification automatise (docs/06_SPECIFICATIONS.md) ;
 # les « userTask » restent des décisions humaines.
 PA, AP, ACHAT, OUTIL = "Plateforme agréée", "Comptabilité fournisseurs", "Acheteur / valideur", "Contrôles automatiques (Python)"
 construire(
@@ -158,3 +158,31 @@ construire(
      ("g_ecart", "liasse", "non"), ("liasse", "valider", ""), ("valider", "integrer", ""), ("integrer", "fin", "")],
     [],
     "reporting_filiale_uk.bpmn")
+
+ADV, OUTIL3, PA2, COMPTA = "ADV (administration des ventes)", "Contrôles automatiques (Python)", "Plateforme agréée", "Comptabilité clients"
+construire(
+    "emission_facture", "Émission d'une facture client et e-reporting, cible (sociétés françaises)",
+    [ADV, OUTIL3, PA2, COMPTA],
+    [("s", "startEvent", "Livraison ou prestation terminée", ADV, 0),
+     ("creer", "userTask", "Créer la facture dans l'ERP", ADV, 1),
+     ("mentions", "serviceTask", "Contrôler les mentions et les doublons (F1 à F7)", OUTIL3, 1),
+     ("g_ok", "exclusiveGateway", "Anomalie ?", OUTIL3, 2),
+     ("corriger", "userTask", "Corriger la fiche client ou la facture", ADV, 2),
+     ("classer", "serviceTask", "Classer le flux (RG7)", OUTIL3, 3),
+     ("g_flux", "exclusiveGateway", "Client français assujetti ?", OUTIL3, 4),
+     ("deposer", "serviceTask", "Déposer la facture électronique", PA2, 4),
+     ("ereport", "serviceTask", "Préparer l'e-reporting (international, B2C)", OUTIL3, 5),
+     ("transmettre", "serviceTask", "Transmettre l'e-reporting, 3 fois par mois", PA2, 6),
+     ("g_statut", "exclusiveGateway", "Rejetée ?", PA2, 5),
+     ("redeposer", "userTask", "Corriger la même facture (pas de nouveau numéro)", COMPTA, 5),
+     ("comptab", "serviceTask", "Comptabiliser la vente", COMPTA, 6),
+     ("encaisser", "userTask", "Lettrer l'encaissement", COMPTA, 7),
+     ("encaissee", "serviceTask", "Statut « Encaissée » si TVA à l'encaissement (RG8)", PA2, 8),
+     ("fin", "endEvent", "Facture soldée", COMPTA, 9)],
+    [("s", "creer", ""), ("creer", "mentions", ""), ("mentions", "g_ok", ""), ("g_ok", "corriger", "oui"),
+     ("corriger", "mentions", ""), ("g_ok", "classer", "non"), ("classer", "g_flux", ""),
+     ("g_flux", "deposer", "oui"), ("g_flux", "ereport", "non"), ("ereport", "transmettre", ""),
+     ("deposer", "g_statut", ""), ("g_statut", "redeposer", "oui"), ("redeposer", "deposer", ""), ("g_statut", "comptab", "non"),
+     ("transmettre", "comptab", ""), ("comptab", "encaisser", ""), ("encaisser", "encaissee", ""), ("encaissee", "fin", "")],
+    [],
+    "emission_facture.bpmn")

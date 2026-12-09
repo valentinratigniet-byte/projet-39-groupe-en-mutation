@@ -37,12 +37,15 @@ côtés.
 
 | Mission | Livrable |
 |---|---|
-| Cadrer le projet, évaluer les impacts | [01 Note de cadrage](docs/01_NOTE_DE_CADRAGE.md) (objectifs chiffrés, périmètre, RACI, planning, risques) · [03 Matrice d'impacts](docs/03_MATRICE_IMPACTS.md) (comptabilité, données, systèmes, processus, organisation) |
-| Harmoniser les pratiques entre équipes | [02 État des lieux et journal des décisions](docs/02_ETAT_DES_LIEUX_ET_DECISIONS.md) (écarts FR / UK, 10 décisions avec alternatives écartées) |
-| Concevoir les processus, repérer l'automatisable | BPMN 2.0 : [réception d'une facture fournisseur](bpmn/reception_facture.png) · [reporting mensuel de la filiale](bpmn/reporting_filiale_uk.png) |
-| Traduire les besoins en spécifications | [04 Spécifications fonctionnelles](docs/04_SPECIFICATIONS.md) (RG1 à RG9, critères d'acceptation chiffrés) |
-| Fiabiliser les données financières | `groupe/` : conversion, rapprochements, contrôles de facture, extraction d'e-reporting ; recette en CI |
-| Accompagner la mise en œuvre | [05 Kit de déploiement](docs/05_DEPLOIEMENT.md) (vagues, formation, guide d'une page, indicateurs) · [06 UK playbook and executive summary (EN)](docs/06_UK_PLAYBOOK_EN.md) |
+| Travailler en transversal avec les équipes finance, opérationnelles et informatiques, et traduire les besoins métiers en **règles de gestion** | [05 Besoins et règles de gestion](docs/05_BESOINS_ET_REGLES_DE_GESTION.md) : 16 besoins par équipe, puis la chaîne besoin → règle → contrôle → test → livrable |
+| **Cadrer** le projet | [01 Note de cadrage](docs/01_NOTE_DE_CADRAGE.md) : objectifs chiffrés, périmètre, RACI, planning, risques, et 5 propositions à la DAF au-delà de la demande |
+| **Analyser les pratiques existantes** | [02 État des lieux et journal des décisions](docs/02_ETAT_DES_LIEUX_ET_DECISIONS.md) : écarts FR / UK chiffrés, 10 décisions avec les alternatives écartées |
+| **Évaluer les impacts** sur la comptabilité, les données et les systèmes | [03 Matrice d'impacts](docs/03_MATRICE_IMPACTS.md) : comptabilité, données, systèmes, processus, organisation |
+| **Concevoir les processus comptables**, repérer les étapes automatisables | [04 Processus et automatisation](docs/04_PROCESSUS_ET_AUTOMATISATION.md) : 3 BPMN ([émission](bpmn/emission_facture.png), [réception](bpmn/reception_facture.png), [reporting de la filiale](bpmn/reporting_filiale_uk.png)), grille de 16 étapes dont 10 automatisables |
+| **Faire évoluer les outils** : spécifications fonctionnelles | [06 Spécifications](docs/06_SPECIFICATIONS.md) : règles RG1 à RG9 et évolutions des outils EV1 à EV6, avec critères d'acceptation |
+| **Fiabiliser les données financières** avec les équipes data | [07 Données financières](docs/07_DONNEES_FINANCIERES.md) : rôles finance / data, contrats de données contrôlés, dictionnaire, indicateurs de qualité ; code `groupe/` et recette en CI |
+| **Accompagner la mise en œuvre**, veiller à la cohérence des pratiques | [08 Déploiement](docs/08_DEPLOIEMENT.md) : vagues, gouvernance, règles de cohérence, glossaire FR / EN, formation, guide d'une page |
+| **Anglais** opérationnel | [09 UK playbook and executive summary](docs/09_UK_PLAYBOOK_EN.md) |
 
 ![Reporting mensuel de la filiale britannique, processus cible](bpmn/reporting_filiale_uk.png)
 
@@ -56,8 +59,8 @@ data/factures/            273 factures émises en novembre avec les champs de la
 data/catalogue_anomalies.csv   les 23 anomalies injectées, pour que la recette prouve qu'on les trouve
 groupe/referentiel.py     sociétés, plan groupe, plan britannique, table de correspondance, SIREN et TVA
 groupe/taux.py            taux du jour et taux moyen (RG2)
-groupe/controles.py       RG1 à RG9 ; écrit sorties/
-bpmn/                     processus cibles (XML BPMN 2.0, rendus avec bpmn-js)
+groupe/controles.py       contrats de données, règles RG1 à RG9 ; écrit sorties/
+bpmn/                     3 processus cibles (XML BPMN 2.0, rendus avec bpmn-js)
 ```
 
 - Les données sont générées avec une graine fixe : en CI, la régénération doit redonner exactement les fichiers publiés.

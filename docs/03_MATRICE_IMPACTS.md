@@ -1,7 +1,7 @@
 # 03. Matrice d'impacts
 
 Chaque ligne indique un changement, ce qu'il touche et la réponse prévue. Les références RG et C/F renvoient aux
-[spécifications](04_SPECIFICATIONS.md). Échelle d'impact : 1 faible, 2 moyen, 3 fort.
+[spécifications](06_SPECIFICATIONS.md). Échelle d'impact : 1 faible, 2 moyen, 3 fort.
 
 | # | Changement | Comptabilité | Données | Systèmes | Processus | Organisation | Impact | Réponse |
 |---|---|---|---|---|---|---|---|---|
@@ -13,7 +13,7 @@ Chaque ligne indique un changement, ce qu'il touche et la réponse prévue. Les 
 | I6 | E-reporting B2B international et B2C | sans effet sur les écritures | 31 lignes en novembre (4 ventes internationales, 6 acquisitions auprès de U, 21 totaux B2C journaliers) | extraction vers la plateforme, 3 fois par mois | rapprochement e-reporting / comptabilité avant chaque envoi | un responsable par société | 2 | RG7, sortie `e_reporting_2026-11.csv` |
 | I7 | Données de paiement | aucun effet sur le calcul de la TVA, qui reste exigible à l'encaissement | statut « Encaissée » pour 81 factures (77 de Démo Logistique ; 4 de Démo Distribution : 2 refacturations de frais de siège et 2 factures sans catégorie, comptées par prudence) | lettrage bancaire → statut | l'encaissement déclenche le statut | la trésorerie alimente la fiscalité | 2 | RG8 |
 | I8 | Coupure intragroupe en fin de mois | facture non parvenue à provisionner | date d'émission comparée à la date de saisie | aucun | contrôle avant clôture | règle de coupure commune FR / UK | 2 | C3, provision |
-| I9 | Pratiques différentes FR / UK | réévaluation au taux de clôture imposée (D6) | aucun | aucun | procédure de clôture UK réécrite | formation en anglais de l'équipe UK | 2 | [playbook EN](06_UK_PLAYBOOK_EN.md) |
+| I9 | Pratiques différentes FR / UK | réévaluation au taux de clôture imposée (D6) | aucun | aucun | procédure de clôture UK réécrite | formation en anglais de l'équipe UK | 2 | [playbook EN](09_UK_PLAYBOOK_EN.md) |
 
 ## Ce que le croisement des deux sujets apporte
 

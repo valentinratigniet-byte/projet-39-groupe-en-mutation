@@ -46,3 +46,14 @@ def test_donnees_paiement_seulement_tva_a_l_encaissement():
     assert not any(f["donnees_paiement"] for f in d if f["client_pays"] != "FR")  # autoliquidation
     assert all(f["donnees_paiement"] for f in d if f["societe"] == "A" and f["client_pays"] == "FR"
                and f["client_type"] == "entreprise")
+
+
+def test_contrat_de_donnees(tmp_path, monkeypatch):
+    import shutil
+    import groupe.controles as c
+    assert c.verifier_contrats() == []
+    shutil.copytree(c.DONNEES, tmp_path / "data")
+    tb = tmp_path / "data" / "filiale_uk" / "trial_balance_2026-11-30.csv"
+    tb.write_text(tb.read_text(encoding="utf-8").replace("debit_gbp", "debit"), encoding="utf-8")
+    monkeypatch.setattr(c, "DONNEES", tmp_path / "data")
+    assert any("trial_balance_2026-11-30" in e for e in c.verifier_contrats())

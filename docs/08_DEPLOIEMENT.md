@@ -1,4 +1,4 @@
-# 05. Kit de déploiement
+# 08. Kit de déploiement
 
 ## Vagues d'émission (décision D10)
 
@@ -10,13 +10,44 @@
 
 Pendant chaque vague, un client reçoit ses factures par un seul canal. C'est la parade au doublon F7.
 
+## Gouvernance et cohérence des pratiques entre équipes
+
+| Instance | Rythme | Participants | Ce qui s'y décide |
+|---|---|---|---|
+| Comité de pilotage | mensuel, après la clôture | DAF, référent projet, DSI, contrôle de gestion | avancement des vagues, indicateurs, arbitrages ; décisions inscrites au journal (02) |
+| Point clôture FR / UK | mensuel, J+2, 30 min, en anglais | comptable UK, comptables FR, contrôle de gestion | écarts intragroupe restants, nouveaux codes, coupure |
+| Point hebdomadaire de déploiement | chaque semaine pendant une vague | référent projet, ADV de la société, DSI | rejets de la semaine et leurs causes, corrections de fiches clients |
+| Revue des règles de gestion | trimestrielle | référent projet, équipe data, fiscal | évolution des textes, seuils, nouvelles règles |
+
+Pour que les pratiques restent les mêmes d'une équipe à l'autre :
+
+- **Une règle de gestion, un seul endroit.** Elle est écrite dans les [spécifications](06_SPECIFICATIONS.md), codée
+  dans `groupe/` et testée. Une équipe qui veut une exception la demande, sans la coder dans son tableur.
+- **Une demande d'évolution, un circuit.** La demande précise le besoin, la règle touchée et l'impact
+  (grille du [03](03_MATRICE_IMPACTS.md)). Le référent projet l'instruit, puis le comité de pilotage décide.
+- **Les mêmes contrôles pour tous.** Les sociétés françaises et la filiale passent les mêmes contrôles,
+  avec les mêmes seuils (décision D7). Les écarts de pratiques constatés sont suivis dans le [02](02_ETAT_DES_LIEUX_ET_DECISIONS.md)
+  jusqu'à leur fermeture.
+- **Un vocabulaire commun FR / UK** : glossaire ci-dessous, repris dans le playbook.
+
+| Français | English |
+|---|---|
+| balance générale | trial balance |
+| compte d'attente | suspense account |
+| écart de conversion | translation difference (OCI) |
+| taux de clôture / taux moyen / taux historique | closing rate / average rate / historical rate |
+| coupure | cut-off |
+| facture non parvenue | accrual for invoices not yet received |
+| rapprochement intragroupe | intercompany reconciliation |
+| plateforme agréée | approved e-invoicing platform (PA) |
+
 ## Formation
 
 | Public | Durée | Contenu | Support |
 |---|---|---|---|
 | ADV et comptables FR | 2 h | quatre nouvelles mentions, rejet ou refus, lire un statut, corriger avant de redéposer | guide d'une page ci-dessous |
 | Acheteurs et valideurs | 1 h | valider dans l'outil, refuser avec motif, mettre en litige | BPMN [réception d'une facture](../bpmn/reception_facture.png) |
-| Comptable de la filiale UK | 2 h, en anglais | réévaluation au taux de clôture, nouveaux codes, coupure intragroupe | [playbook EN](06_UK_PLAYBOOK_EN.md) |
+| Comptable de la filiale UK | 2 h, en anglais | réévaluation au taux de clôture, nouveaux codes, coupure intragroupe | [playbook EN](09_UK_PLAYBOOK_EN.md) |
 | Contrôle de gestion | 1 h | lire `resume_2026-11.json`, expliquer l'écart de conversion, mettre à jour la table | spécifications RG1 à RG4 |
 
 ## Guide d'une page : émettre une facture conforme

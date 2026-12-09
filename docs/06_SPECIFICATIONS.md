@@ -1,6 +1,7 @@
-# 04. Spécifications fonctionnelles
+# 06. Spécifications fonctionnelles
 
-Chaque règle se traduit en code. Le code de référence se trouve dans `groupe/` : `referentiel.py` pour les
+Les besoins ([05](05_BESOINS_ET_REGLES_DE_GESTION.md)) y sont traduits en **règles de gestion** (RG1 à RG9)
+et en évolutions des outils (EV1 à EV6). Chaque règle se traduit en code. Le code de référence se trouve dans `groupe/` : `referentiel.py` pour les
 tables, `controles.py` pour les règles. Chaque règle a ses critères d'acceptation, rejoués par
 `tests/test_recette.py` à chaque push (CI).
 
@@ -132,6 +133,20 @@ et client.
 - Un **rejet** est le fait de la plateforme : facture non conforme. On la corrige, puis on la redépose.
 - Un **refus** est le fait du client : motif obligatoire, refus définitif.
 - Un litige ne vaut pas refus. Il se règle par un avoir.
+
+## Évolutions des outils
+
+Ce que chaque outil doit changer pour appliquer les règles. Ces évolutions sont rédigées pour la DSI et
+l'éditeur, avec des critères d'acceptation.
+
+| # | Outil | Évolution | Règle | Critère d'acceptation |
+|---|---|---|---|---|
+| EV1 | ERP, fiche client | Champs `SIREN` (obligatoire si client français assujetti) et `TVA intracommunautaire`, calculée à partir du SIREN et non saisie ; champ `type de client` (entreprise, public, particulier) et `pays` | RG5, RG7 | impossible d'enregistrer un client français assujetti sans SIREN valide (clé de Luhn) |
+| EV2 | ERP, modèle de facture | Nouvelles zones : catégorie de l'opération (LB, PS, LBPS) déduite de l'article, mention d'option pour les débits par société, adresse de livraison si différente | RG5 | les 3 modèles de facture (M, A, B) portent les zones ; le modèle de B porte la mention débits |
+| EV3 | ERP → contrôles → plateforme | Les contrôles F1 à F7 tournent avant le dépôt. Une facture en anomalie reste en brouillon, avec son motif | RG5, RG6, D9 | une facture sans SIREN ne part pas ; le motif est visible par l'ADV |
+| EV4 | ERP, comptabilité clients | Le lettrage d'une prestation de A déclenche l'envoi du statut « Encaissée » (date, montant par taux de TVA) | RG8 | 100 % des encaissements de prestations domestiques de A produisent un statut |
+| EV5 | Saisie des achats en devise | `Montantdevise` et `Idevise` obligatoires quand le fournisseur facture dans une autre devise que l'EUR | RG4 (C4) | impossible de valider une pièce d'un fournisseur en GBP sans devise |
+| EV6 | Référentiel groupe | Table de correspondance UK → groupe versionnée, avec date d'effet, modifiée seulement par le contrôle de gestion | RG1, D1 | toute modification est tracée (qui, quand, pourquoi) |
 
 ## Sorties produites
 
