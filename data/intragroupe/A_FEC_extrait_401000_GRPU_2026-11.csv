@@ -1,0 +1,11 @@
+JournalCode,JournalLib,EcritureNum,EcritureDate,CompteNum,CompteLib,CompAuxNum,CompAuxLib,PieceRef,PieceDate,EcritureLib,Debit,Credit,EcritureLet,DateLet,ValidDate,Montantdevise,Idevise
+HA,Achats,HA0001,20261102,624100,Transports groupe,,,INV-U-1101,20261102,INV-U-1101 transport Douvres,"10152,93","0,00",,,20261102,"8485,82",GBP
+HA,Achats,HA0001,20261102,401000,Fournisseurs,GRPU,Démo Freight Ltd,INV-U-1101,20261102,INV-U-1101 transport Douvres,"0,00","10152,93",,,20261102,"8485,82",GBP
+HA,Achats,HA0002,20261104,624100,Transports groupe,,,INV-U-1102,20261104,INV-U-1102 transport Douvres,"11460,88","0,00",,,20261104,"9565,25",GBP
+HA,Achats,HA0002,20261104,401000,Fournisseurs,GRPU,Démo Freight Ltd,INV-U-1102,20261104,INV-U-1102 transport Douvres,"0,00","11460,88",,,20261104,"9565,25",GBP
+HA,Achats,HA0003,20261113,624100,Transports groupe,,,INV-U-1103,20261113,INV-U-1103 transport Douvres,"13828,80","0,00",,,20261113,,
+HA,Achats,HA0003,20261113,401000,Fournisseurs,GRPU,Démo Freight Ltd,INV-U-1103,20261113,INV-U-1103 transport Douvres,"0,00","13828,80",,,20261113,,
+HA,Achats,HA0004,20261117,624100,Transports groupe,,,INV-U-1104,20261117,INV-U-1104 transport Douvres,"10127,83","0,00",,,20261117,"8436,99",GBP
+HA,Achats,HA0004,20261117,401000,Fournisseurs,GRPU,Démo Freight Ltd,INV-U-1104,20261117,INV-U-1104 transport Douvres,"0,00","10127,83",,,20261117,"8436,99",GBP
+HA,Achats,HA0005,20261130,624100,Transports groupe,,,INV-U-1105,20261130,INV-U-1105 transport Douvres,"11692,78","0,00",,,20261130,"9762,30",GBP
+HA,Achats,HA0005,20261130,401000,Fournisseurs,GRPU,Démo Freight Ltd,INV-U-1105,20261130,INV-U-1105 transport Douvres,"0,00","11692,78",,,20261130,"9762,30",GBP

@@ -1,0 +1,27 @@
+nominal,libelle_uk,compte_groupe,partenaire,taux,solde_gbp,solde_eur
+0050,Motor vehicles - cost,218200,,clôture,1200000.0,1437297.88
+0051,Motor vehicles - depreciation,281820,,clôture,-440000.0,-527009.22
+1100,Trade debtors,411000,,clôture,232402.5,278359.68
+1103,Amounts owed by group undertakings,411000,A,clôture,58417.73,69969.73
+1200,Bank current account,512000,,clôture,222703.78,266743.06
+2100,Trade creditors,401000,,clôture,-145905.44,-174757.98
+2105,Amounts owed to group undertakings,401000,M,clôture,-4250.0,-5090.43
+2200,Sales tax control (output VAT),445710,,clôture,-110674.99,-132560.77
+2201,Purchase tax control (input VAT),445660,,clôture,64365.06,77093.14
+2210,PAYE and National Insurance,442100,,clôture,-16660.0,-19954.49
+3000,Ordinary shares,101300,,historique,-100000.0,-117133.05
+3200,Retained earnings at acquisition,106800,,historique,-883000.0,-1034284.84
+4000,Freight sales - UK customers,706000,,moyen mensuel,-373374.95,-445075.79
+4010,Freight sales - group (Démo Logistique),706200,A,moyen mensuel,-98309.0,-117265.43
+5000,Subcontracted haulage,611000,,moyen mensuel,189437.34,225753.48
+7000,Gross wages,641000,,moyen mensuel,96000.0,114414.77
+7006,Employer's National Insurance,645000,,moyen mensuel,12200.0,14540.21
+7100,Rent,613200,,moyen mensuel,18000.0,21452.77
+7300,Fuel and oil,606100,,moyen mensuel,43107.97,51363.24
+7400,Travelling,625100,,moyen mensuel,3700.0,4409.74
+7502,Telephone,626000,,moyen mensuel,1280.0,1525.53
+7505,Software subscriptions,471000,,moyen mensuel,1240.0,1484.47
+7900,Bank charges,627000,,moyen mensuel,820.0,977.29
+8000,Depreciation,681120,,moyen mensuel,20000.0,23836.41
+8100,Management fee - group,622600,M,moyen mensuel,8500.0,10130.47
+,Écart de conversion,107000,,,0.0,-26219.87

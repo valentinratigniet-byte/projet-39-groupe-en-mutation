@@ -1,0 +1,31 @@
+# Recette rejouée à chaque push : données régénérées identiques, 23 anomalies trouvées, écarts expliqués, BPMN valides.
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  recette:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest
+      - name: Données publiées = données régénérées
+        run: |
+          python -m groupe.generer
+          git diff --exit-code -- data/
+      - name: Contrôles du mois
+        run: python -m groupe.controles
+      - name: Recette
+        run: python -m pytest -q tests
+      - name: BPMN 2.0 bien formés et à jour
+        run: |
+          python bpmn/construire.py
+          python -c "import xml.etree.ElementTree as E, glob; [E.parse(f) for f in glob.glob('bpmn/*.bpmn')]; print('bpmn ok')"
+          git diff --exit-code -- bpmn/*.bpmn

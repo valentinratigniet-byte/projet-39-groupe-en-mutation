@@ -1,0 +1,13 @@
+nominal_code,name,debit_gbp,credit_gbp
+0050,Motor vehicles - cost,1200000.00,0.00
+0051,Motor vehicles - depreciation,0.00,420000.00
+1100,Trade debtors,210000.00,0.00
+1103,Amounts owed by group undertakings,8992.43,0.00
+1200,Bank current account,145000.00,0.00
+2100,Trade creditors,0.00,118000.00
+2200,Sales tax control (output VAT),0.00,36000.00
+2201,Purchase tax control (input VAT),14000.00,0.00
+2210,PAYE and National Insurance,0.00,12000.00
+3000,Ordinary shares,0.00,100000.00
+3200,Retained earnings at acquisition,0.00,883000.00
+4010,Freight sales - group (Démo Logistique),0.00,8992.43

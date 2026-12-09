@@ -1,0 +1,60 @@
+{
+  "conversion": {
+    "taux_cloture": 0.8349,
+    "taux_historique": 0.85373,
+    "taux_moyens": [
+      0.8428213636363636,
+      0.8353171428571429
+    ],
+    "ecart_conversion_credit": 26219.87,
+    "ecart_explique": 26219.88,
+    "decomposition": {
+      "capitaux propres à l'acquisition": 25968.62,
+      "résultat d'octobre": 216.47,
+      "résultat de novembre": 34.79
+    },
+    "resultat_gbp": [
+      19229.62,
+      58169.02
+    ]
+  },
+  "rapprochements": [
+    {
+      "flux": "Créance de U sur A / dette de A",
+      "cote_1_eur": 69969.73,
+      "cote_2_eur": 57263.22,
+      "ecart": 12706.51,
+      "causes": {
+        "facture(s) non comptabilisée(s) par A (coupure)": 12710.7,
+        "dette en GBP de A non réévaluée au taux de clôture": -4.19
+      },
+      "inexplique": 0.0,
+      "ok": true
+    },
+    {
+      "flux": "Dette de U envers M / créance de M",
+      "cote_1_eur": 5090.43,
+      "cote_2_eur": 5000.0,
+      "ecart": 90.43,
+      "causes": {
+        "dette en EUR de U non réévaluée au taux de clôture (taux budget 0,85)": 90.43
+      },
+      "inexplique": 0.0,
+      "ok": true
+    }
+  ],
+  "controles_uk": [
+    {
+      "code": "C1",
+      "libelle": "Correspondance des comptes britanniques",
+      "ok": false,
+      "detail": "1 compte(s) sans correspondance : 7505 Software subscriptions (1,240.00 GBP en compte d'attente)"
+    },
+    {
+      "code": "C2",
+      "libelle": "Écart de conversion expliqué (tolérance : arrondis de ligne, 0,05 EUR)",
+      "ok": true,
+      "detail": "26,219.87 EUR, expliqué 26,219.88 EUR (reste -0.01)"
+    }
+  ]
+}

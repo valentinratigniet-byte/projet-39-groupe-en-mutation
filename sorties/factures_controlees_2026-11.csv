@@ -1,0 +1,274 @@
+numero,societe,date,client_id,client_nom,client_type,client_pays,client_siren,client_tva,categorie_operation,option_debits_mentionnee,livraison_adresse_differente,mention_adresse_livraison,montant_ht,tva,devise,canal,intragroupe,flux,anomalies,donnees_paiement,canal_non_conforme
+M-2611-0001,M,2026-11-12,CL028,Client Démo 028,entreprise,FR,000001289,FR96000001289,LB,0,1,0,5368.48,1073.70,EUR,papier,,facture électronique B2B (plateforme agréée),F6,,1
+M-2611-0002,M,2026-11-03,CL046,Client Démo 046,entreprise,FR,000001461,FR30000001461,LB,0,0,0,6004.97,1200.99,EUR,papier,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0003,M,2026-11-27,CL031,Client Démo 031,entreprise,FR,000001313,FR71000001313,LB,0,0,0,6867.12,1373.42,EUR,edi,,facture électronique B2B (plateforme agréée),,,0
+M-2611-0004,M,2026-11-13,CL052,Client Démo 052,entreprise,FR,000001529,FR40000001529,LB,0,0,0,3732.15,746.43,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0005,M,2026-11-19,CL034,Client Démo 034,entreprise,FR,000001347,FR76000001347,LB,0,0,0,1008.21,201.64,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0006,M,2026-11-13,CL049,Client Démo 049,entreprise,FR,000001495,FR35000001495,LB,0,0,0,2425.44,485.09,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0007,M,2026-11-23,CL047,Client Démo 047,entreprise,FR,000001479,FR84000001479,LB,0,1,0,8738.34,1747.67,EUR,edi,,facture électronique B2B (plateforme agréée),F6,,0
+M-2611-0008,M,2026-11-02,CL003,Client Démo 003,entreprise,FR,000001032,FR04000001032,LB,0,1,0,6620.08,1324.02,EUR,edi,,facture électronique B2B (plateforme agréée),F6,,0
+M-2611-0009,M,2026-11-26,CL039,Client Démo 039,entreprise,FR,000001396,FR29000001396,LB,0,0,0,5478.57,1095.71,EUR,edi,,facture électronique B2B (plateforme agréée),,,0
+M-2611-0010,M,2026-11-25,CL053,Client Démo 053,entreprise,FR,000001537,FR64000001537,LB,0,0,0,5760.36,1152.07,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0011,M,2026-11-10,CL042,Client Démo 042,entreprise,FR,000001420,FR04000001420,LB,0,0,0,4843.03,968.61,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0012,M,2026-11-11,CL046,Client Démo 046,entreprise,FR,000001461,FR30000001461,LB,0,0,0,1527.06,305.41,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0013,M,2026-11-16,CL032,Client Démo 032,entreprise,FR,000001321,FR95000001321,LB,0,0,0,8021.61,1604.32,EUR,edi,,facture électronique B2B (plateforme agréée),,,0
+M-2611-0014,M,2026-11-10,CL048,Client Démo 048,entreprise,FR,000001487,FR11000001487,LB,0,0,0,7596.66,1519.33,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0015,M,2026-11-06,CL038,Client Démo 038,entreprise,FR,000001388,FR05000001388,LB,0,0,0,1944.68,388.94,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0016,M,2026-11-09,CL019,Client Démo 019,entreprise,FR,000001198,FR17000001198,LB,0,0,0,741.19,148.24,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0017,M,2026-11-11,CL056,Client Démo 056,entreprise,FR,000001560,FR36000001560,LB,0,0,0,814.45,162.89,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0018,M,2026-11-05,CL008,Client Démo 008,entreprise,FR,000001081,FR54000001081,LB,0,0,0,7251.32,1450.26,EUR,edi,,facture électronique B2B (plateforme agréée),,,0
+M-2611-0019,M,2026-11-12,CL023,Client Démo 023,entreprise,FR,000001230,FR16000001230,LB,0,0,0,6124.42,1224.88,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0020,M,2026-11-25,CL019,Client Démo 019,entreprise,FR,,FR17000001198,LB,0,0,0,977.45,195.49,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),F1,,1
+M-2611-0021,M,2026-11-02,CL019,Client Démo 019,entreprise,FR,000001198,FR17000001198,LB,0,1,1,5015.05,1003.01,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0022,M,2026-11-23,CL010,Client Démo 010,entreprise,FR,000001107,FR35000001107,LB,0,0,0,1479.16,295.83,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0023,M,2026-11-10,CL029,Client Démo 029,entreprise,FR,000001297,FR23000001297,LB,0,0,0,3224.31,644.86,EUR,papier,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0024,M,2026-11-03,CL024,Client Démo 024,entreprise,FR,000001248,FR70000001248,LB,0,1,1,7600.45,1520.09,EUR,edi,,facture électronique B2B (plateforme agréée),,,0
+M-2611-0025,M,2026-11-02,CL022,Client Démo 022,entreprise,FR,000001222,FR89000001222,LB,0,0,0,5578.12,1115.62,EUR,edi,,facture électronique B2B (plateforme agréée),,,0
+M-2611-0026,M,2026-11-04,CL037,Client Démo 037,entreprise,FR,000001370,FR48000001370,LB,0,0,0,2786.11,557.22,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0027,M,2026-11-02,CL057,Client Démo 057,entreprise,FR,000001578,FR90000001578,LB,0,0,0,4870.30,974.06,EUR,edi,,facture électronique B2B (plateforme agréée),,,0
+M-2611-0028,M,2026-11-17,CL002,Client Démo 002,entreprise,FR,000001024,FR77000001024,LB,0,0,0,3950.54,790.11,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0029,M,2026-11-03,CL040,Client Démo 040,entreprise,FR,000001404,FR53000001404,LB,0,0,0,8723.08,1744.62,EUR,edi,,facture électronique B2B (plateforme agréée),,,0
+M-2611-0030,M,2026-11-30,CL003,Client Démo 003,entreprise,FR,000001032,FR04000001032,LB,0,0,0,7292.68,1458.54,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0031,M,2026-11-20,CL006,Client Démo 006,entreprise,FR,000001065,FR06000001065,LB,0,0,0,6987.52,1397.50,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0032,M,2026-11-05,CL043,Client Démo 043,entreprise,FR,000001438,FR58000001438,LB,0,0,0,1519.95,303.99,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0033,M,2026-11-13,CL016,Client Démo 016,entreprise,FR,000001164,FR12000001164,LB,0,0,0,3184.42,636.88,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0034,M,2026-11-23,CL033,Client Démo 033,entreprise,FR,000001339,FR52000001339,LB,0,0,0,1433.68,286.74,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0035,M,2026-11-10,CL023,Client Démo 023,entreprise,FR,000001230,FR16000001230,LB,0,1,1,5784.81,1156.96,EUR,papier,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0036,M,2026-11-09,CL041,Client Démo 041,entreprise,FR,000001412,FR77000001412,LB,0,0,0,2730.93,546.19,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0037,M,2026-11-02,CL060,Client Démo 060,entreprise,FR,000001602,FR65000001602,LB,0,1,1,5525.54,1105.11,EUR,edi,,facture électronique B2B (plateforme agréée),,,0
+M-2611-0038,M,2026-11-09,CL051,Client Démo 051,entreprise,FR,000001511,FR83000001511,LB,0,0,0,4333.88,866.78,EUR,papier,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0039,M,2026-11-16,CL009,Client Démo 009,entreprise,FR,000001099,FR11000001099,LB,0,0,0,3470.20,694.04,EUR,edi,,facture électronique B2B (plateforme agréée),,,0
+M-2611-0040,M,2026-11-04,CL046,Client Démo 046,entreprise,FR,000001461,FR30000001461,LB,0,0,0,8847.63,1769.53,EUR,edi,,facture électronique B2B (plateforme agréée),,,0
+M-2611-0041,M,2026-11-02,CL002,Client Démo 002,entreprise,FR,000001024,FR77000001024,LB,0,0,0,7939.57,1587.91,EUR,edi,,facture électronique B2B (plateforme agréée),,,0
+M-2611-0042,M,2026-11-19,CL056,Client Démo 056,entreprise,FR,000001560,FR36000001560,LB,0,0,0,638.50,127.70,EUR,edi,,facture électronique B2B (plateforme agréée),,,0
+M-2611-0043,M,2026-11-26,CL032,Client Démo 032,entreprise,FR,,FR95000001321,LB,0,0,0,4041.36,808.27,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),F1,,1
+M-2611-0044,M,2026-11-25,CL034,Client Démo 034,entreprise,FR,000001348,,LB,0,0,0,8365.56,1673.11,EUR,edi,,facture électronique B2B (plateforme agréée),F2,,0
+M-2611-0045,M,2026-11-26,CL006,Client Démo 006,entreprise,FR,000001065,FR06000001065,LB,0,1,1,3589.52,717.90,EUR,papier,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0046,M,2026-11-17,CL037,Client Démo 037,entreprise,FR,000001370,FR48000001370,LB,0,1,1,2678.35,535.67,EUR,edi,,facture électronique B2B (plateforme agréée),,,0
+M-2611-0047,M,2026-11-09,CL059,Client Démo 059,entreprise,FR,000001594,FR41000001594,LB,0,0,0,4881.91,976.38,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0048,M,2026-11-20,CL030,Client Démo 030,entreprise,FR,000001305,FR47000001305,LB,0,0,0,8623.15,1724.63,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0049,M,2026-11-04,CL025,Client Démo 025,entreprise,FR,000001255,FR91000001255,LB,0,1,1,508.08,101.62,EUR,edi,,facture électronique B2B (plateforme agréée),,,0
+M-2611-0050,M,2026-11-16,CL042,Client Démo 042,entreprise,FR,000001420,FR04000001420,LB,0,0,0,4488.41,897.68,EUR,edi,,facture électronique B2B (plateforme agréée),,,0
+M-2611-0051,M,2026-11-05,CL048,Client Démo 048,entreprise,FR,000001487,FR11000001487,LB,0,0,0,7558.36,1511.67,EUR,edi,,facture électronique B2B (plateforme agréée),,,0
+M-2611-0052,M,2026-11-24,CL007,Client Démo 007,entreprise,FR,000001073,FR30000001073,LB,0,0,0,7360.39,1472.08,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0053,M,2026-11-18,CL049,Client Démo 049,entreprise,FR,000001495,FR35000001495,,0,0,0,2899.31,579.86,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),F4,statut Encaissée,1
+M-2611-0054,M,2026-11-04,CL032,Client Démo 032,entreprise,FR,000001321,FR95000001321,LB,0,1,1,2230.68,446.14,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0055,M,2026-11-09,CL058,Client Démo 058,entreprise,FR,000001586,FR17000001586,LB,0,0,0,4993.75,998.75,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0056,M,2026-11-16,CL048,Client Démo 048,entreprise,FR,000001487,FR11000001487,LB,0,0,0,5245.82,1049.16,EUR,edi,,facture électronique B2B (plateforme agréée),,,0
+M-2611-0057,M,2026-11-06,CL004,Client Démo 004,entreprise,FR,000001040,FR28000001040,LB,0,0,0,1368.65,273.73,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0058,M,2026-11-23,CL055,Client Démo 055,entreprise,FR,000001553,,LB,0,0,0,6643.32,1328.66,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),F2,,1
+M-2611-0059,M,2026-11-23,CL003,Client Démo 003,entreprise,FR,000001032,FR04000001032,LB,0,0,0,5057.34,1011.47,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0060,M,2026-11-18,CL042,Client Démo 042,entreprise,FR,000001420,FR04000001420,LB,0,0,0,2939.06,587.81,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0061,M,2026-11-13,CL028,Client Démo 028,entreprise,FR,000001289,FR96000001289,LB,0,1,1,861.41,172.28,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0062,M,2026-11-27,CL036,Client Démo 036,entreprise,FR,000001362,FR24000001362,LB,0,0,0,8593.84,1718.77,EUR,edi,,facture électronique B2B (plateforme agréée),,,0
+M-2611-0063,M,2026-11-03,CL002,Client Démo 002,entreprise,FR,000001024,FR77000001024,LB,0,0,0,8187.55,1637.51,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0064,M,2026-11-25,CL033,Client Démo 033,entreprise,FR,000001339,FR52000001339,LB,0,1,1,3085.12,617.02,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0065,M,2026-11-12,CL001,Client Démo 001,entreprise,FR,000001016,FR53000001016,LB,0,0,0,5798.75,1159.75,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0066,M,2026-11-27,CL052,Client Démo 052,entreprise,FR,000001529,FR40000001529,LB,0,0,0,2829.04,565.81,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0067,M,2026-11-24,CL006,Client Démo 006,entreprise,FR,000001065,FR06000001065,LB,0,0,0,6576.37,1315.27,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0068,M,2026-11-19,CL037,Client Démo 037,entreprise,FR,000001370,FR48000001370,LB,0,0,0,7813.01,1562.60,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0069,M,2026-11-03,CL028,Client Démo 028,entreprise,FR,000001289,FR96000001289,LB,0,0,0,7292.21,1458.44,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0070,M,2026-11-19,CL023,Client Démo 023,entreprise,FR,000001230,FR16000001230,LB,0,1,1,1104.02,220.80,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0071,M,2026-11-04,CL001,Client Démo 001,entreprise,FR,000001016,FR53000001016,LB,0,0,0,5036.21,1007.24,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0072,M,2026-11-16,CL060,Client Démo 060,entreprise,FR,000001602,FR65000001602,LB,0,0,0,7531.64,1506.33,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0073,M,2026-11-12,CL047,Client Démo 047,entreprise,FR,000001479,FR84000001479,LB,0,1,1,5940.69,1188.14,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0074,M,2026-11-24,CL057,Client Démo 057,entreprise,FR,000001578,FR90000001578,LB,0,0,0,1106.51,221.30,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0075,M,2026-11-05,CL050,Client Démo 050,entreprise,FR,000001503,FR59000001503,LB,0,1,1,5662.18,1132.44,EUR,edi,,facture électronique B2B (plateforme agréée),,,0
+M-2611-0076,M,2026-11-12,CL060,Client Démo 060,entreprise,FR,000001602,FR65000001602,LB,0,0,0,5144.93,1028.99,EUR,edi,,facture électronique B2B (plateforme agréée),,,0
+M-2611-0077,M,2026-11-18,CL013,Client Démo 013,entreprise,FR,000001131,FR10000001131,LB,0,1,1,5884.02,1176.80,EUR,edi,,facture électronique B2B (plateforme agréée),,,0
+M-2611-0078,M,2026-11-09,CL060,Client Démo 060,entreprise,FR,000001602,FR65000001602,LB,0,0,0,8205.27,1641.05,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0079,M,2026-11-16,CL038,Client Démo 038,entreprise,FR,000001388,FR05000001388,LB,0,0,0,1412.95,282.59,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0080,M,2026-11-18,CL004,Client Démo 004,entreprise,FR,000001040,FR28000001040,LB,0,0,0,3990.14,798.03,EUR,edi,,facture électronique B2B (plateforme agréée),,,0
+M-2611-0081,M,2026-11-03,CL051,Client Démo 051,entreprise,FR,000001511,FR83000001511,LB,0,0,0,8316.91,1663.38,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0082,M,2026-11-12,CL059,Client Démo 059,entreprise,FR,000001594,FR41000001594,LB,0,0,0,719.76,143.95,EUR,edi,,facture électronique B2B (plateforme agréée),,,0
+M-2611-0083,M,2026-11-02,CL052,Client Démo 052,entreprise,FR,000001529,FR40000001529,LB,0,0,0,1680.30,336.06,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0084,M,2026-11-13,CL016,Client Démo 016,entreprise,FR,000001164,FR12000001164,LB,0,0,0,5152.56,1030.51,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0085,M,2026-11-11,CL052,Client Démo 052,entreprise,FR,000001529,FR40000001529,LB,0,1,1,2867.26,573.45,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0086,M,2026-11-25,CL049,Client Démo 049,entreprise,FR,000001495,FR35000001495,LB,0,1,1,5918.94,1183.79,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0087,M,2026-11-24,CL046,Client Démo 046,entreprise,FR,000001461,FR30000001461,,0,0,0,8791.08,1758.22,EUR,edi,,facture électronique B2B (plateforme agréée),F4,statut Encaissée,0
+M-2611-0088,M,2026-11-05,CL009,Client Démo 009,entreprise,FR,000001099,FR84000005553,LB,0,0,0,5173.81,1034.76,EUR,edi,,facture électronique B2B (plateforme agréée),F3,,0
+M-2611-0089,M,2026-11-02,CL034,Client Démo 034,entreprise,FR,000001347,FR76000001347,LB,0,0,0,2429.75,485.95,EUR,papier,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0090,M,2026-11-24,CL042,Client Démo 042,entreprise,FR,000001420,FR04000001420,LB,0,0,0,1002.11,200.42,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0091,M,2026-11-30,CL014,Client Démo 014,entreprise,FR,000001149,FR64000001149,LB,0,0,0,5452.32,1090.46,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0092,M,2026-11-17,CL002,Client Démo 002,entreprise,FR,000001024,FR77000001024,LB,0,0,0,7814.00,1562.80,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0093,M,2026-11-06,CL030,Client Démo 030,entreprise,FR,000001305,FR47000001305,LB,0,0,0,7037.21,1407.44,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0094,M,2026-11-19,CL052,Client Démo 052,entreprise,FR,000001529,FR40000001529,LB,0,0,0,1198.15,239.63,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0095,M,2026-11-19,CL021,Client Démo 021,entreprise,FR,000001214,FR65000001214,LB,0,0,0,6451.59,1290.32,EUR,edi,,facture électronique B2B (plateforme agréée),,,0
+M-2611-0096,M,2026-11-23,CL041,Client Démo 041,entreprise,FR,000001412,FR77000001412,LB,0,0,0,5975.61,1195.12,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0097,M,2026-11-13,CL054,Client Démo 054,entreprise,FR,000001545,FR88000001545,LB,0,0,0,8871.02,1774.20,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0098,M,2026-11-11,CL006,Client Démo 006,entreprise,FR,000001065,FR06000001065,LB,0,0,0,3410.59,682.12,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0099,M,2026-11-20,CL060,Client Démo 060,entreprise,FR,000001602,FR65000001602,LB,0,1,1,7736.87,1547.37,EUR,edi,,facture électronique B2B (plateforme agréée),,,0
+M-2611-0100,M,2026-11-25,CL055,Client Démo 055,entreprise,FR,000001552,FR12000001552,LB,0,1,1,6399.61,1279.92,EUR,edi,,facture électronique B2B (plateforme agréée),,,0
+M-2611-0101,M,2026-11-05,CL041,Client Démo 041,entreprise,FR,000001412,FR77000001412,LB,0,1,1,8181.20,1636.24,EUR,edi,,facture électronique B2B (plateforme agréée),,,0
+M-2611-0102,M,2026-11-19,CL036,Client Démo 036,entreprise,FR,000001362,FR24000001362,LB,0,0,0,4615.04,923.01,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0103,M,2026-11-17,CL043,Client Démo 043,entreprise,FR,000001438,FR58000001438,LB,0,1,1,8107.29,1621.46,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0104,M,2026-11-17,CL027,Client Démo 027,entreprise,FR,000001271,FR42000001271,LB,0,0,0,605.68,121.14,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0105,M,2026-11-09,CL025,Client Démo 025,entreprise,FR,000001255,FR91000001255,LB,0,0,0,5504.03,1100.81,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0106,M,2026-11-27,CL017,Client Démo 017,entreprise,FR,000001172,FR36000001172,LB,0,1,1,5778.31,1155.66,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0107,M,2026-11-12,CL009,Client Démo 009,entreprise,FR,000001099,FR11000001099,LB,0,0,0,5442.43,1088.49,EUR,edi,,facture électronique B2B (plateforme agréée),,,0
+M-2611-0108,M,2026-11-03,CL026,Client Démo 026,entreprise,FR,000001263,FR18000001263,LB,0,0,0,6827.77,1365.55,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0109,M,2026-11-13,CL029,Client Démo 029,entreprise,FR,000001297,FR23000001297,LB,0,0,0,2980.12,596.02,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0110,M,2026-11-18,CL016,Client Démo 016,entreprise,FR,000001164,FR12000001164,LB,0,0,0,7562.00,1512.40,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+M-2611-0111,M,2026-11-12,PU01,Commune Démo 01,public,FR,000009019,,LB,0,0,0,5543.34,1108.67,EUR,portail_public,,facture électronique (entité publique),,,0
+M-2611-0112,M,2026-11-09,PU02,Commune Démo 02,public,FR,000009027,,LB,0,0,0,2882.54,576.51,EUR,portail_public,,facture électronique (entité publique),,,0
+M-2611-0113,M,2026-11-11,PU03,Commune Démo 03,public,FR,000009035,,LB,0,0,0,2880.03,576.01,EUR,portail_public,,facture électronique (entité publique),,,0
+M-2611-0114,M,2026-11-16,UK01,Harbour Retail Ltd,entreprise,GB,,,LB,0,0,0,6373.12,0.00,EUR,pdf_mail,,e-reporting B2B international (facture par facture),,,0
+M-2611-0115,M,2026-11-20,UK02,Kent Wholesale Ltd,entreprise,GB,,,LB,0,0,0,8669.49,0.00,EUR,pdf_mail,,e-reporting B2B international (facture par facture),,,0
+M-2611-0116,M,2026-11-02,PART,Particuliers (ventes au comptoir),particulier,FR,,,LB,0,0,0,2396.97,479.39,EUR,caisse,,e-reporting B2C (agrégé par jour),,,0
+M-2611-0117,M,2026-11-03,PART,Particuliers (ventes au comptoir),particulier,FR,,,LB,0,0,0,2360.49,472.10,EUR,caisse,,e-reporting B2C (agrégé par jour),,,0
+M-2611-0118,M,2026-11-04,PART,Particuliers (ventes au comptoir),particulier,FR,,,LB,0,0,0,1611.28,322.26,EUR,caisse,,e-reporting B2C (agrégé par jour),,,0
+M-2611-0119,M,2026-11-05,PART,Particuliers (ventes au comptoir),particulier,FR,,,LB,0,0,0,857.32,171.46,EUR,caisse,,e-reporting B2C (agrégé par jour),,,0
+M-2611-0120,M,2026-11-06,PART,Particuliers (ventes au comptoir),particulier,FR,,,LB,0,0,0,2213.54,442.71,EUR,caisse,,e-reporting B2C (agrégé par jour),,,0
+M-2611-0121,M,2026-11-09,PART,Particuliers (ventes au comptoir),particulier,FR,,,LB,0,0,0,1903.65,380.73,EUR,caisse,,e-reporting B2C (agrégé par jour),,,0
+M-2611-0122,M,2026-11-10,PART,Particuliers (ventes au comptoir),particulier,FR,,,LB,0,0,0,2315.85,463.17,EUR,caisse,,e-reporting B2C (agrégé par jour),,,0
+M-2611-0123,M,2026-11-11,PART,Particuliers (ventes au comptoir),particulier,FR,,,LB,0,0,0,1273.36,254.67,EUR,caisse,,e-reporting B2C (agrégé par jour),,,0
+M-2611-0124,M,2026-11-12,PART,Particuliers (ventes au comptoir),particulier,FR,,,LB,0,0,0,2388.44,477.69,EUR,caisse,,e-reporting B2C (agrégé par jour),,,0
+M-2611-0125,M,2026-11-13,PART,Particuliers (ventes au comptoir),particulier,FR,,,LB,0,0,0,2122.68,424.54,EUR,caisse,,e-reporting B2C (agrégé par jour),,,0
+M-2611-0126,M,2026-11-16,PART,Particuliers (ventes au comptoir),particulier,FR,,,LB,0,0,0,2377.74,475.55,EUR,caisse,,e-reporting B2C (agrégé par jour),,,0
+M-2611-0127,M,2026-11-17,PART,Particuliers (ventes au comptoir),particulier,FR,,,LB,0,0,0,671.08,134.22,EUR,caisse,,e-reporting B2C (agrégé par jour),,,0
+M-2611-0128,M,2026-11-18,PART,Particuliers (ventes au comptoir),particulier,FR,,,LB,0,0,0,2120.12,424.02,EUR,caisse,,e-reporting B2C (agrégé par jour),,,0
+M-2611-0129,M,2026-11-19,PART,Particuliers (ventes au comptoir),particulier,FR,,,LB,0,0,0,1330.18,266.04,EUR,caisse,,e-reporting B2C (agrégé par jour),,,0
+M-2611-0130,M,2026-11-20,PART,Particuliers (ventes au comptoir),particulier,FR,,,LB,0,0,0,961.05,192.21,EUR,caisse,,e-reporting B2C (agrégé par jour),,,0
+M-2611-0131,M,2026-11-23,PART,Particuliers (ventes au comptoir),particulier,FR,,,LB,0,0,0,2399.65,479.93,EUR,caisse,,e-reporting B2C (agrégé par jour),,,0
+M-2611-0132,M,2026-11-24,PART,Particuliers (ventes au comptoir),particulier,FR,,,LB,0,0,0,919.29,183.86,EUR,caisse,,e-reporting B2C (agrégé par jour),,,0
+M-2611-0133,M,2026-11-25,PART,Particuliers (ventes au comptoir),particulier,FR,,,LB,0,0,0,1450.19,290.04,EUR,caisse,,e-reporting B2C (agrégé par jour),,,0
+M-2611-0134,M,2026-11-26,PART,Particuliers (ventes au comptoir),particulier,FR,,,LB,0,0,0,766.63,153.33,EUR,caisse,,e-reporting B2C (agrégé par jour),,,0
+M-2611-0135,M,2026-11-27,PART,Particuliers (ventes au comptoir),particulier,FR,,,LB,0,0,0,961.37,192.27,EUR,caisse,,e-reporting B2C (agrégé par jour),,,0
+M-2611-0136,M,2026-11-30,PART,Particuliers (ventes au comptoir),particulier,FR,,,LB,0,0,0,2269.62,453.92,EUR,caisse,,e-reporting B2C (agrégé par jour),,,0
+M-2611-0137,M,2026-11-02,GRPA,Démo Logistique,entreprise,FR,000000026,FR90000000026,PS,0,0,0,3200.00,640.00,EUR,pdf_mail,A,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+M-2611-0138,M,2026-11-02,GRPB,Démo Services,entreprise,FR,000000034,FR17000000034,PS,0,0,0,2100.00,420.00,EUR,pdf_mail,B,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+M-2611-0139,M,2026-11-02,GRPU,Démo Freight Ltd,entreprise,GB,,,PS,0,0,0,5000.00,0.00,EUR,pdf_mail,U,e-reporting B2B international (facture par facture),,,0
+A-2611-0001,A,2026-11-24,CL037,Client Démo 037,entreprise,FR,000001370,FR48000001370,PS,0,0,0,3114.86,622.97,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0002,A,2026-11-02,CL057,Client Démo 057,entreprise,FR,000001578,FR90000001578,PS,0,0,0,860.50,172.10,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0003,A,2026-11-17,CL044,Client Démo 044,entreprise,FR,000001446,FR82000001446,PS,0,0,0,349.63,69.93,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0004,A,2026-11-18,CL060,Client Démo 060,entreprise,FR,000001602,FR65000001602,PS,0,0,0,343.76,68.75,EUR,edi,,facture électronique B2B (plateforme agréée),,statut Encaissée,0
+A-2611-0005,A,2026-11-09,CL016,Client Démo 016,entreprise,FR,000001164,FR12000001164,PS,0,0,0,4067.60,813.52,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0006,A,2026-11-25,CL004,Client Démo 004,entreprise,FR,000001040,FR28000001040,PS,0,0,0,496.12,99.22,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0007,A,2026-11-03,CL039,Client Démo 039,entreprise,FR,000001396,FR29000001396,PS,0,0,0,3431.33,686.27,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0008,A,2026-11-20,CL026,Client Démo 026,entreprise,FR,000001263,FR18000001263,PS,0,0,0,676.77,135.35,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0009,A,2026-11-25,CL059,Client Démo 059,entreprise,FR,000001594,FR41000001594,PS,0,0,0,721.28,144.26,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0010,A,2026-11-19,CL018,Client Démo 018,entreprise,FR,000001180,FR60000001180,PS,0,0,0,1600.79,320.16,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0011,A,2026-11-04,CL049,Client Démo 049,entreprise,FR,000001495,FR35000001495,PS,0,0,0,3159.62,631.92,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0012,A,2026-11-02,CL025,Client Démo 025,entreprise,FR,000001255,FR91000001255,PS,0,0,0,759.16,151.83,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0013,A,2026-11-24,CL015,Client Démo 015,entreprise,FR,000001156,FR85000001156,PS,0,0,0,2721.76,544.35,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0014,A,2026-11-09,CL004,Client Démo 004,entreprise,FR,000001040,FR28000001040,PS,0,0,0,2439.04,487.81,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0015,A,2026-11-06,CL045,Client Démo 045,entreprise,FR,000001453,FR06000001453,PS,0,0,0,4384.49,876.90,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0016,A,2026-11-16,CL030,Client Démo 030,entreprise,FR,000001305,FR47000001305,PS,0,0,0,2885.97,577.19,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0017,A,2026-11-27,CL002,Client Démo 002,entreprise,FR,000001024,FR77000001024,PS,0,0,0,855.93,171.19,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0018,A,2026-11-20,CL025,Client Démo 025,entreprise,FR,000001255,FR91000001255,PS,0,0,0,2855.84,571.17,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0019,A,2026-11-24,CL004,Client Démo 004,entreprise,FR,000001040,FR28000001040,PS,0,0,0,611.58,122.32,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0020,A,2026-11-02,CL004,Client Démo 004,entreprise,FR,000001040,FR28000001040,PS,0,0,0,2120.93,424.19,EUR,edi,,facture électronique B2B (plateforme agréée),,statut Encaissée,0
+A-2611-0021,A,2026-11-05,CL052,Client Démo 052,entreprise,FR,000001529,FR40000001529,PS,0,0,0,3698.79,739.76,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0022,A,2026-11-23,CL053,Client Démo 053,entreprise,FR,000001537,FR64000001537,PS,0,0,0,4352.25,870.45,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0023,A,2026-11-20,CL004,Client Démo 004,entreprise,FR,000001040,FR28000001040,PS,0,0,0,4094.92,818.98,EUR,papier,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0024,A,2026-11-25,CL001,Client Démo 001,entreprise,FR,000001016,FR53000001016,PS,0,0,0,3718.42,743.68,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0025,A,2026-11-30,CL041,Client Démo 041,entreprise,FR,000001412,FR77000001412,PS,0,0,0,3049.31,609.86,EUR,papier,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0026,A,2026-11-18,CL041,Client Démo 041,entreprise,FR,000001412,FR77000001412,PS,0,0,0,1835.84,367.17,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0027,A,2026-11-30,CL022,Client Démo 022,entreprise,FR,000001222,FR89000001222,PS,0,0,0,2253.14,450.63,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0028,A,2026-11-19,CL008,Client Démo 008,entreprise,FR,000001081,FR54000001081,PS,0,0,0,3445.97,689.19,EUR,papier,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0029,A,2026-11-18,CL020,Client Démo 020,entreprise,FR,000001206,FR41000001206,PS,0,0,0,2767.34,553.47,EUR,edi,,facture électronique B2B (plateforme agréée),,statut Encaissée,0
+A-2611-0030,A,2026-11-06,CL041,Client Démo 041,entreprise,FR,000001412,FR77000001412,PS,0,0,0,3278.27,655.65,EUR,edi,,facture électronique B2B (plateforme agréée),,statut Encaissée,0
+A-2611-0031,A,2026-11-30,CL051,Client Démo 051,entreprise,FR,000001511,FR83000001511,PS,0,0,0,1696.29,339.26,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0032,A,2026-11-26,CL042,Client Démo 042,entreprise,FR,000001420,FR04000001420,PS,0,0,0,1243.91,248.78,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0033,A,2026-11-24,CL001,Client Démo 001,entreprise,FR,000001016,FR53000001016,PS,0,0,0,1114.64,222.93,EUR,papier,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0034,A,2026-11-10,CL035,Client Démo 035,entreprise,FR,000001354,FR00000001354,PS,0,0,0,690.61,138.12,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0035,A,2026-11-27,CL007,Client Démo 007,entreprise,FR,000001073,FR30000001073,PS,0,0,0,2142.41,428.48,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0036,A,2026-11-09,CL027,Client Démo 027,entreprise,FR,000001271,FR42000001271,PS,0,0,0,2793.48,558.70,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0037,A,2026-11-04,CL014,Client Démo 014,entreprise,FR,000001149,FR64000001149,PS,0,0,0,2648.87,529.77,EUR,edi,,facture électronique B2B (plateforme agréée),,statut Encaissée,0
+A-2611-0038,A,2026-11-09,CL023,Client Démo 023,entreprise,FR,000001230,FR16000001230,PS,0,0,0,1621.23,324.25,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0039,A,2026-11-06,CL006,Client Démo 006,entreprise,FR,000001065,FR06000001065,PS,0,0,0,3705.05,741.01,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0040,A,2026-11-24,CL038,Client Démo 038,entreprise,FR,000001388,FR05000001388,PS,0,0,0,4444.39,888.88,EUR,edi,,facture électronique B2B (plateforme agréée),,statut Encaissée,0
+A-2611-0041,A,2026-11-11,CL008,Client Démo 008,entreprise,FR,000001081,FR54000001081,PS,0,0,0,354.31,70.86,EUR,papier,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0042,A,2026-11-17,CL006,Client Démo 006,entreprise,FR,000001065,FR06000001065,PS,0,0,0,4390.90,878.18,EUR,edi,,facture électronique B2B (plateforme agréée),,statut Encaissée,0
+A-2611-0043,A,2026-11-05,CL006,Client Démo 006,entreprise,FR,000001065,FR06000001065,PS,0,0,0,3305.48,661.10,EUR,edi,,facture électronique B2B (plateforme agréée),,statut Encaissée,0
+A-2611-0044,A,2026-11-11,CL037,Client Démo 037,entreprise,FR,000001370,FR48000001370,PS,0,0,0,1579.48,315.90,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0045,A,2026-11-11,CL037,Client Démo 037,entreprise,FR,000001370,FR48000001370,PS,0,0,0,772.95,154.59,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0046,A,2026-11-12,CL031,Client Démo 031,entreprise,FR,000001313,FR71000001313,PS,0,0,0,485.82,97.16,EUR,edi,,facture électronique B2B (plateforme agréée),,statut Encaissée,0
+A-2611-0047,A,2026-11-23,CL047,Client Démo 047,entreprise,FR,000001479,FR84000001479,PS,0,0,0,1417.88,283.58,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0048,A,2026-11-04,CL030,Client Démo 030,entreprise,FR,000001305,FR47000001305,PS,0,0,0,2691.15,538.23,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0049,A,2026-11-26,CL025,Client Démo 025,entreprise,FR,000001255,FR91000001255,PS,0,0,0,899.95,179.99,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0050,A,2026-11-24,CL028,Client Démo 028,entreprise,FR,000001289,FR96000001289,PS,0,0,0,868.60,173.72,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0051,A,2026-11-09,CL020,Client Démo 020,entreprise,FR,000001206,FR41000001206,PS,0,0,0,2269.55,453.91,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0052,A,2026-11-17,CL006,Client Démo 006,entreprise,FR,000001065,FR06000001065,PS,0,0,0,782.01,156.40,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0053,A,2026-11-11,CL014,Client Démo 014,entreprise,FR,000001149,FR64000001149,PS,0,0,0,948.20,189.64,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0054,A,2026-11-19,CL056,Client Démo 056,entreprise,FR,000001560,FR36000001560,PS,0,0,0,2548.77,509.75,EUR,papier,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0055,A,2026-11-03,CL006,Client Démo 006,entreprise,FR,000001065,FR06000001065,PS,0,0,0,2975.92,595.18,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0056,A,2026-11-19,CL058,Client Démo 058,entreprise,FR,000001586,FR17000001586,PS,0,0,0,929.05,185.81,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0057,A,2026-11-10,CL044,Client Démo 044,entreprise,FR,000001446,FR82000001446,PS,0,0,0,2067.18,413.44,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0058,A,2026-11-04,CL051,Client Démo 051,entreprise,FR,000001511,FR83000001511,PS,0,0,0,2496.21,499.24,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0059,A,2026-11-17,CL011,Client Démo 011,entreprise,FR,000001115,FR59000001115,PS,0,0,0,1017.72,203.54,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0060,A,2026-11-16,CL035,Client Démo 035,entreprise,FR,000001354,FR00000001354,PS,0,0,0,4020.02,804.00,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0061,A,2026-11-26,CL002,Client Démo 002,entreprise,FR,000001024,FR77000001024,PS,0,0,0,2210.62,442.12,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0062,A,2026-11-02,CL041,Client Démo 041,entreprise,FR,000001412,FR77000001412,PS,0,0,0,541.40,108.28,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0063,A,2026-11-19,CL040,Client Démo 040,entreprise,FR,000001404,FR53000001404,PS,0,0,0,961.23,192.25,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0064,A,2026-11-10,CL037,Client Démo 037,entreprise,FR,000001370,FR48000001370,PS,0,0,0,1363.13,272.63,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0065,A,2026-11-10,CL024,Client Démo 024,entreprise,FR,,FR70000001248,PS,0,0,0,2457.84,491.57,EUR,edi,,facture électronique B2B (plateforme agréée),F1,statut Encaissée,0
+A-2611-0066,A,2026-11-13,CL041,Client Démo 041,entreprise,FR,000001412,FR77000001412,PS,0,0,0,3921.99,784.40,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0067,A,2026-11-09,CL026,Client Démo 026,entreprise,FR,000001263,FR18000001263,PS,0,0,0,4122.86,824.57,EUR,papier,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0068,A,2026-11-05,CL053,Client Démo 053,entreprise,FR,000001537,FR64000001537,,0,0,0,1936.84,387.37,EUR,edi,,facture électronique B2B (plateforme agréée),F4,statut Encaissée,0
+A-2611-0069,A,2026-11-05,CL016,Client Démo 016,entreprise,FR,000001164,FR12000001164,PS,0,0,0,486.28,97.26,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0070,A,2026-11-05,CL055,Client Démo 055,entreprise,FR,000001552,FR12000001552,PS,0,0,0,3813.62,762.72,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0071,A,2026-11-20,CL009,Client Démo 009,entreprise,FR,000001099,FR11000001099,PS,0,0,0,1847.04,369.41,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0072,A,2026-11-11,CL024,Client Démo 024,entreprise,FR,000001248,FR70000001248,PS,0,0,0,2110.89,422.18,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0073,A,2026-11-16,CL036,Client Démo 036,entreprise,FR,000001362,FR24000001362,PS,0,0,0,869.11,173.82,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0074,A,2026-11-02,CL060,Client Démo 060,entreprise,FR,000001602,FR65000001602,PS,0,0,0,2181.23,436.25,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0075,A,2026-11-06,CL044,Client Démo 044,entreprise,FR,000001446,FR82000001446,PS,0,0,0,2417.53,483.51,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+A-2611-0076,A,2026-11-05,PU01,Commune Démo 01,public,FR,000009019,,PS,0,0,0,2750.00,550.00,EUR,portail_public,,facture électronique (entité publique),,statut Encaissée,0
+A-2611-0077,A,2026-11-30,BE01,Démo Benelux SA,entreprise,BE,,,PS,0,0,0,6400.00,0.00,EUR,pdf_mail,,e-reporting B2B international (facture par facture),,,0
+A-2611-0078,A,2026-11-27,GRPM,Démo Distribution,entreprise,FR,000000018,FR66000000018,PS,0,0,0,18600.00,3720.00,EUR,pdf_mail,M,facture électronique B2B (plateforme agréée),,statut Encaissée,1
+B-2611-0001,B,2026-11-06,CL027,Client Démo 027,entreprise,FR,000001271,FR42000001271,PS,0,0,0,3888.25,777.65,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),F5,,1
+B-2611-0002,B,2026-11-24,CL048,Client Démo 048,entreprise,FR,000001487,FR11000001487,PS,0,0,0,844.04,168.81,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),F5,,1
+B-2611-0003,B,2026-11-06,CL052,Client Démo 052,entreprise,FR,000001529,FR40000001529,PS,0,0,0,4993.12,998.62,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),F5,,1
+B-2611-0004,B,2026-11-11,CL034,Client Démo 034,entreprise,FR,000001347,FR76000001347,LBPS,0,0,0,6189.92,1237.98,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),F5,,1
+B-2611-0005,B,2026-11-16,CL011,Client Démo 011,entreprise,FR,000001115,FR59000001115,LBPS,0,0,0,5777.19,1155.44,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),F5,,1
+B-2611-0006,B,2026-11-05,CL050,Client Démo 050,entreprise,FR,000001503,FR59000001503,PS,1,0,0,4358.48,871.70,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0007,B,2026-11-23,CL004,Client Démo 004,entreprise,FR,000001040,FR28000001040,PS,1,0,0,5445.33,1089.07,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0008,B,2026-11-17,CL019,Client Démo 019,entreprise,FR,000001198,FR17000001198,PS,1,0,0,4254.38,850.88,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0009,B,2026-11-27,CL042,Client Démo 042,entreprise,FR,000001420,FR04000001420,LBPS,1,0,0,1165.26,233.05,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0010,B,2026-11-30,CL023,Client Démo 023,entreprise,FR,000001230,FR16000001230,PS,1,0,0,2450.27,490.05,EUR,papier,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0011,B,2026-11-25,CL016,Client Démo 016,entreprise,FR,000001164,FR12000001164,PS,1,0,0,1813.02,362.60,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0012,B,2026-11-24,CL046,Client Démo 046,entreprise,FR,000001461,FR30000001461,PS,1,0,0,3896.97,779.39,EUR,papier,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0013,B,2026-11-20,CL012,Client Démo 012,entreprise,FR,000001123,FR83000001123,LBPS,1,0,0,1556.68,311.34,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0014,B,2026-11-03,CL008,Client Démo 008,entreprise,FR,000001081,FR54000001081,PS,1,0,0,3704.78,740.96,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0015,B,2026-11-13,CL005,Client Démo 005,entreprise,FR,000001057,FR79000001057,PS,1,0,0,4820.86,964.17,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0016,B,2026-11-23,CL032,Client Démo 032,entreprise,FR,000001321,FR95000001321,PS,1,0,0,3248.40,649.68,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0017,B,2026-11-16,CL028,Client Démo 028,entreprise,FR,000001289,FR96000001289,PS,1,0,0,2216.45,443.29,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0018,B,2026-11-24,CL050,Client Démo 050,entreprise,FR,000001503,FR59000001503,PS,1,0,0,505.39,101.08,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0019,B,2026-11-23,CL035,Client Démo 035,entreprise,FR,000001354,FR00000001354,PS,1,0,0,2788.17,557.63,EUR,papier,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0020,B,2026-11-18,CL055,Client Démo 055,entreprise,FR,000001552,FR12000001552,PS,1,0,0,3888.14,777.63,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0021,B,2026-11-03,CL036,Client Démo 036,entreprise,FR,000001362,FR24000001362,PS,1,0,0,3660.09,732.02,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0022,B,2026-11-11,CL018,Client Démo 018,entreprise,FR,000001180,FR60000001180,PS,1,0,0,1992.96,398.59,EUR,papier,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0023,B,2026-11-30,CL049,Client Démo 049,entreprise,FR,000001495,FR35000001495,PS,1,0,0,889.76,177.95,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0024,B,2026-11-23,CL035,Client Démo 035,entreprise,FR,000001354,FR00000001354,PS,1,0,0,1149.61,229.92,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0025,B,2026-11-09,CL009,Client Démo 009,entreprise,FR,000001099,FR11000001099,PS,1,0,0,3283.85,656.77,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0026,B,2026-11-10,CL049,Client Démo 049,entreprise,FR,000001495,FR35000001495,LBPS,1,0,0,2344.97,468.99,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0027,B,2026-11-27,CL006,Client Démo 006,entreprise,FR,000001065,FR06000001065,PS,1,0,0,2211.75,442.35,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0028,B,2026-11-17,CL048,Client Démo 048,entreprise,FR,000001487,FR11000001487,PS,1,0,0,2971.54,594.31,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0029,B,2026-11-17,CL008,Client Démo 008,entreprise,FR,000001081,FR54000001081,PS,1,0,0,642.75,128.55,EUR,papier,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0030,B,2026-11-27,CL023,Client Démo 023,entreprise,FR,000001230,FR16000001230,PS,1,0,0,6338.62,1267.72,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0031,B,2026-11-19,CL015,Client Démo 015,entreprise,FR,000001156,FR85000001156,PS,1,0,0,4910.29,982.06,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0032,B,2026-11-18,CL051,Client Démo 051,entreprise,FR,000001511,FR83000001511,PS,1,0,0,4948.30,989.66,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0033,B,2026-11-25,CL006,Client Démo 006,entreprise,FR,000001065,FR06000001065,LBPS,1,0,0,2423.75,484.75,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0034,B,2026-11-26,CL007,Client Démo 007,entreprise,FR,000001073,FR30000001073,PS,1,0,0,636.10,127.22,EUR,papier,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0035,B,2026-11-05,CL028,Client Démo 028,entreprise,FR,000001289,FR96000001289,PS,1,0,0,4549.19,909.84,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0036,B,2026-11-19,CL047,Client Démo 047,entreprise,FR,000001479,FR84000001479,PS,1,0,0,1319.69,263.94,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0037,B,2026-11-11,CL002,Client Démo 002,entreprise,FR,000001024,FR77000001024,PS,1,0,0,3698.99,739.80,EUR,papier,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0038,B,2026-11-25,CL029,Client Démo 029,entreprise,FR,000001297,FR23000001297,PS,1,0,0,5265.53,1053.11,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0039,B,2026-11-13,CL034,Client Démo 034,entreprise,FR,000001347,FR76000001347,PS,1,0,0,2028.32,405.66,EUR,papier,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0040,B,2026-11-20,CL024,Client Démo 024,entreprise,FR,000001248,FR70000001248,PS,1,0,0,4367.65,873.53,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0041,B,2026-11-20,CL059,Client Démo 059,entreprise,FR,000001594,FR41000001594,PS,1,0,0,558.58,111.72,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0042,B,2026-11-23,CL034,Client Démo 034,entreprise,FR,000001347,FR76000001347,PS,1,0,0,3910.11,782.02,EUR,papier,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0043,B,2026-11-05,CL026,Client Démo 026,entreprise,FR,,FR18000001263,PS,1,0,0,6158.67,1231.73,EUR,papier,,facture électronique B2B (plateforme agréée),F1,,1
+B-2611-0044,B,2026-11-25,CL059,Client Démo 059,entreprise,FR,000001594,FR41000001594,PS,1,0,0,2165.81,433.16,EUR,papier,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0045,B,2026-11-12,CL020,Client Démo 020,entreprise,FR,000001206,FR41000001206,LBPS,1,0,0,6786.60,1357.32,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0046,B,2026-11-27,CL023,Client Démo 023,entreprise,FR,000001230,FR16000001230,PS,1,0,0,6689.44,1337.89,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0047,B,2026-11-16,CL004,Client Démo 004,entreprise,FR,000001040,FR28000001040,PS,1,0,0,4864.76,972.95,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0048,B,2026-11-18,CL059,Client Démo 059,entreprise,FR,000001594,FR41000001594,PS,1,0,0,3769.30,753.86,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0049,B,2026-11-02,CL007,Client Démo 007,entreprise,FR,000001073,FR30000001073,PS,1,0,0,1811.21,362.24,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0050,B,2026-11-04,CL047,Client Démo 047,entreprise,FR,000001479,FR84000001479,PS,1,0,0,1375.77,275.15,EUR,papier,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0051,B,2026-11-30,CL017,Client Démo 017,entreprise,FR,000001172,FR36000001172,PS,1,0,0,1078.71,215.74,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0052,B,2026-11-27,CL006,Client Démo 006,entreprise,FR,000001065,FR06000001065,PS,1,0,0,3614.91,722.98,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0053,B,2026-11-06,CL018,Client Démo 018,entreprise,FR,000001180,FR60000001180,PS,1,0,0,5154.56,1030.91,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0054,B,2026-11-05,CL015,Client Démo 015,entreprise,FR,000001156,FR85000001156,PS,1,0,0,4752.46,950.49,EUR,pdf_mail,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0055,B,2026-11-26,CL045,Client Démo 045,entreprise,FR,000001453,FR06000001453,PS,1,0,0,2618.52,523.70,EUR,papier,,facture électronique B2B (plateforme agréée),,,1
+B-2611-0015-BIS,B,2026-11-13,CL005,Client Démo 005,entreprise,FR,000001057,FR79000001057,PS,1,0,0,4820.86,964.17,EUR,edi,,facture électronique B2B (plateforme agréée),F7,,0

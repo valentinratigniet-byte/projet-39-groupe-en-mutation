@@ -1,0 +1,26 @@
+nominal_code,name,debit_gbp,credit_gbp
+0050,Motor vehicles - cost,1200000.00,0.00
+0051,Motor vehicles - depreciation,0.00,440000.00
+1100,Trade debtors,232402.50,0.00
+1103,Amounts owed by group undertakings,58417.73,0.00
+1200,Bank current account,222703.78,0.00
+2100,Trade creditors,0.00,145905.44
+2105,Amounts owed to group undertakings,0.00,4250.00
+2200,Sales tax control (output VAT),0.00,110674.99
+2201,Purchase tax control (input VAT),64365.06,0.00
+2210,PAYE and National Insurance,0.00,16660.00
+3000,Ordinary shares,0.00,100000.00
+3200,Retained earnings at acquisition,0.00,883000.00
+4000,Freight sales - UK customers,0.00,373374.95
+4010,Freight sales - group (Démo Logistique),0.00,98309.00
+5000,Subcontracted haulage,189437.34,0.00
+7000,Gross wages,96000.00,0.00
+7006,Employer's National Insurance,12200.00,0.00
+7100,Rent,18000.00,0.00
+7300,Fuel and oil,43107.97,0.00
+7400,Travelling,3700.00,0.00
+7502,Telephone,1280.00,0.00
+7505,Software subscriptions,1240.00,0.00
+7900,Bank charges,820.00,0.00
+8000,Depreciation,20000.00,0.00
+8100,Management fee - group,8500.00,0.00

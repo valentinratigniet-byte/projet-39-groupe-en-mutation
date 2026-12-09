@@ -1,0 +1,24 @@
+piece,code,description
+7505,C1,"Compte britannique créé en novembre, absent de la table de correspondance"
+INV-U-1103,C4,Montant en devise absent dans le FEC de Démo Logistique
+INV-U-1106,C3,Facture intragroupe non comptabilisée par Démo Logistique (coupure)
+FS-M-202611,C5,Dette en euros non réévaluée au taux de clôture par la filiale
+A-2611-0065,F1,SIREN du client absent
+M-2611-0020,F1,SIREN du client absent
+M-2611-0043,F1,SIREN du client absent
+B-2611-0043,F1,SIREN du client absent
+M-2611-0044,F2,SIREN du client invalide (clé de Luhn)
+M-2611-0058,F2,SIREN du client invalide (clé de Luhn)
+M-2611-0088,F3,Numéro de TVA du client incohérent avec son SIREN
+M-2611-0087,F4,Catégorie de l'opération absente
+A-2611-0068,F4,Catégorie de l'opération absente
+M-2611-0053,F4,Catégorie de l'opération absente
+M-2611-0001,F6,Adresse de livraison différente non mentionnée
+M-2611-0007,F6,Adresse de livraison différente non mentionnée
+M-2611-0008,F6,Adresse de livraison différente non mentionnée
+B-2611-0015-BIS,F7,Doublon de B-2611-0015 envoyé par un second canal
+B-2611-0001,F5,Option pour les débits non mentionnée
+B-2611-0002,F5,Option pour les débits non mentionnée
+B-2611-0003,F5,Option pour les débits non mentionnée
+B-2611-0004,F5,Option pour les débits non mentionnée
+B-2611-0005,F5,Option pour les débits non mentionnée

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI"
+  xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI"
+  id="D_reporting_filiale_uk" targetNamespace="https://github.com/valentinratigniet-byte/projet-39-groupe-en-mutation">
+<bpmn:collaboration id="C_reporting_filiale_uk"><bpmn:participant id="P_reporting_filiale_uk" name="Reporting mensuel de la filiale britannique, cible : J+1 à J+3" processRef="reporting_filiale_uk"/></bpmn:collaboration>
+<bpmn:process id="reporting_filiale_uk" isExecutable="false"><bpmn:laneSet id="LS_reporting_filiale_uk"><bpmn:lane id="L0" name="Comptable de la filiale britannique"><bpmn:flowNodeRef>s</bpmn:flowNodeRef><bpmn:flowNodeRef>reeval</bpmn:flowNodeRef><bpmn:flowNodeRef>tb</bpmn:flowNodeRef></bpmn:lane><bpmn:lane id="L1" name="Contrôles automatiques (Python)"><bpmn:flowNodeRef>t</bpmn:flowNodeRef><bpmn:flowNodeRef>c1</bpmn:flowNodeRef><bpmn:flowNodeRef>g_c1</bpmn:flowNodeRef><bpmn:flowNodeRef>conv</bpmn:flowNodeRef><bpmn:flowNodeRef>rappro</bpmn:flowNodeRef><bpmn:flowNodeRef>g_ecart</bpmn:flowNodeRef><bpmn:flowNodeRef>liasse</bpmn:flowNodeRef></bpmn:lane><bpmn:lane id="L2" name="Contrôleur de gestion groupe"><bpmn:flowNodeRef>mapper</bpmn:flowNodeRef><bpmn:flowNodeRef>arbitrer</bpmn:flowNodeRef><bpmn:flowNodeRef>valider</bpmn:flowNodeRef></bpmn:lane><bpmn:lane id="L3" name="Consolidation groupe"><bpmn:flowNodeRef>integrer</bpmn:flowNodeRef><bpmn:flowNodeRef>fin</bpmn:flowNodeRef></bpmn:lane></bpmn:laneSet>
+<bpmn:startEvent id="s" name="Fin du mois"><bpmn:outgoing>F0</bpmn:outgoing></bpmn:startEvent>
+<bpmn:userTask id="reeval" name="Réévaluer les soldes en EUR au taux de clôture"><bpmn:incoming>F0</bpmn:incoming><bpmn:outgoing>F1</bpmn:outgoing></bpmn:userTask>
+<bpmn:userTask id="tb" name="Déposer la trial balance en GBP"><bpmn:incoming>F1</bpmn:incoming><bpmn:outgoing>F2</bpmn:outgoing></bpmn:userTask>
+<bpmn:intermediateCatchEvent id="t" name="J+1, 8 h"><bpmn:incoming>F2</bpmn:incoming><bpmn:outgoing>F3</bpmn:outgoing><bpmn:timerEventDefinition/></bpmn:intermediateCatchEvent>
+<bpmn:serviceTask id="c1" name="Contrôler la correspondance des comptes (C1)"><bpmn:incoming>F3</bpmn:incoming><bpmn:incoming>F6</bpmn:incoming><bpmn:outgoing>F4</bpmn:outgoing></bpmn:serviceTask>
+<bpmn:exclusiveGateway id="g_c1" name="Compte sans correspondance ?"><bpmn:incoming>F4</bpmn:incoming><bpmn:outgoing>F5</bpmn:outgoing><bpmn:outgoing>F7</bpmn:outgoing></bpmn:exclusiveGateway>
+<bpmn:userTask id="mapper" name="Décider du compte groupe, mettre la table à jour"><bpmn:incoming>F5</bpmn:incoming><bpmn:outgoing>F6</bpmn:outgoing></bpmn:userTask>
+<bpmn:serviceTask id="conv" name="Convertir (IAS 21) avec les taux BCE, expliquer l'écart (C2)"><bpmn:incoming>F7</bpmn:incoming><bpmn:outgoing>F8</bpmn:outgoing></bpmn:serviceTask>
+<bpmn:serviceTask id="rappro" name="Rapprocher l'intragroupe des deux côtés (C3 à C5)"><bpmn:incoming>F8</bpmn:incoming><bpmn:incoming>F11</bpmn:incoming><bpmn:outgoing>F9</bpmn:outgoing></bpmn:serviceTask>
+<bpmn:exclusiveGateway id="g_ecart" name="Écart inexpliqué ?"><bpmn:incoming>F9</bpmn:incoming><bpmn:outgoing>F10</bpmn:outgoing><bpmn:outgoing>F12</bpmn:outgoing></bpmn:exclusiveGateway>
+<bpmn:userTask id="arbitrer" name="Arbitrer avec les deux comptables"><bpmn:incoming>F10</bpmn:incoming><bpmn:outgoing>F11</bpmn:outgoing></bpmn:userTask>
+<bpmn:serviceTask id="liasse" name="Produire la liasse en EUR au plan groupe"><bpmn:incoming>F12</bpmn:incoming><bpmn:outgoing>F13</bpmn:outgoing></bpmn:serviceTask>
+<bpmn:userTask id="valider" name="Commenter et valider"><bpmn:incoming>F13</bpmn:incoming><bpmn:outgoing>F14</bpmn:outgoing></bpmn:userTask>
+<bpmn:userTask id="integrer" name="Intégrer et éliminer l'intragroupe"><bpmn:incoming>F14</bpmn:incoming><bpmn:outgoing>F15</bpmn:outgoing></bpmn:userTask>
+<bpmn:endEvent id="fin" name="Filiale consolidée"><bpmn:incoming>F15</bpmn:incoming></bpmn:endEvent>
+<bpmn:sequenceFlow id="F0" name="" sourceRef="s" targetRef="reeval"/>
+<bpmn:sequenceFlow id="F1" name="" sourceRef="reeval" targetRef="tb"/>
+<bpmn:sequenceFlow id="F2" name="" sourceRef="tb" targetRef="t"/>
+<bpmn:sequenceFlow id="F3" name="" sourceRef="t" targetRef="c1"/>
+<bpmn:sequenceFlow id="F4" name="" sourceRef="c1" targetRef="g_c1"/>
+<bpmn:sequenceFlow id="F5" name="oui" sourceRef="g_c1" targetRef="mapper"/>
+<bpmn:sequenceFlow id="F6" name="" sourceRef="mapper" targetRef="c1"/>
+<bpmn:sequenceFlow id="F7" name="non" sourceRef="g_c1" targetRef="conv"/>
+<bpmn:sequenceFlow id="F8" name="" sourceRef="conv" targetRef="rappro"/>
+<bpmn:sequenceFlow id="F9" name="" sourceRef="rappro" targetRef="g_ecart"/>
+<bpmn:sequenceFlow id="F10" name="oui" sourceRef="g_ecart" targetRef="arbitrer"/>
+<bpmn:sequenceFlow id="F11" name="" sourceRef="arbitrer" targetRef="rappro"/>
+<bpmn:sequenceFlow id="F12" name="non" sourceRef="g_ecart" targetRef="liasse"/>
+<bpmn:sequenceFlow id="F13" name="" sourceRef="liasse" targetRef="valider"/>
+<bpmn:sequenceFlow id="F14" name="" sourceRef="valider" targetRef="integrer"/>
+<bpmn:sequenceFlow id="F15" name="" sourceRef="integrer" targetRef="fin"/>
+</bpmn:process>
+<bpmndi:BPMNDiagram id="BD_reporting_filiale_uk"><bpmndi:BPMNPlane id="BP_reporting_filiale_uk" bpmnElement="C_reporting_filiale_uk">
+<bpmndi:BPMNShape id="P_reporting_filiale_uk_di" bpmnElement="P_reporting_filiale_uk" isHorizontal="true"><dc:Bounds x="40" y="0" width="2090" height="680"/></bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="L0_di" bpmnElement="L0" isHorizontal="true"><dc:Bounds x="70" y="0" width="2060" height="170"/></bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="L1_di" bpmnElement="L1" isHorizontal="true"><dc:Bounds x="70" y="170" width="2060" height="170"/></bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="L2_di" bpmnElement="L2" isHorizontal="true"><dc:Bounds x="70" y="340" width="2060" height="170"/></bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="L3_di" bpmnElement="L3" isHorizontal="true"><dc:Bounds x="70" y="510" width="2060" height="170"/></bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="s_di" bpmnElement="s"><dc:Bounds x="152.0" y="79.0" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="122.0" y="119.0" width="96" height="28"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="reeval_di" bpmnElement="reeval"><dc:Bounds x="275.0" y="61.0" width="120" height="72"/></bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="tb_di" bpmnElement="tb"><dc:Bounds x="440.0" y="61.0" width="120" height="72"/></bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="t_di" bpmnElement="t"><dc:Bounds x="482.0" y="249.0" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="452.0" y="289.0" width="96" height="28"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="c1_di" bpmnElement="c1"><dc:Bounds x="605.0" y="231.0" width="120" height="72"/></bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="g_c1_di" bpmnElement="g_c1" isMarkerVisible="true"><dc:Bounds x="805.0" y="242.0" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="775.0" y="296.0" width="110" height="28"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="mapper_di" bpmnElement="mapper"><dc:Bounds x="770.0" y="401.0" width="120" height="72"/></bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="conv_di" bpmnElement="conv"><dc:Bounds x="935.0" y="231.0" width="120" height="72"/></bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="rappro_di" bpmnElement="rappro"><dc:Bounds x="1100.0" y="231.0" width="120" height="72"/></bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="g_ecart_di" bpmnElement="g_ecart" isMarkerVisible="true"><dc:Bounds x="1300.0" y="242.0" width="50" height="50"/><bpmndi:BPMNLabel><dc:Bounds x="1270.0" y="296.0" width="110" height="28"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="arbitrer_di" bpmnElement="arbitrer"><dc:Bounds x="1265.0" y="401.0" width="120" height="72"/></bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="liasse_di" bpmnElement="liasse"><dc:Bounds x="1430.0" y="231.0" width="120" height="72"/></bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="valider_di" bpmnElement="valider"><dc:Bounds x="1595.0" y="401.0" width="120" height="72"/></bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="integrer_di" bpmnElement="integrer"><dc:Bounds x="1760.0" y="571.0" width="120" height="72"/></bpmndi:BPMNShape>
+<bpmndi:BPMNShape id="fin_di" bpmnElement="fin"><dc:Bounds x="1967.0" y="589.0" width="36" height="36"/><bpmndi:BPMNLabel><dc:Bounds x="1937.0" y="629.0" width="96" height="28"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+<bpmndi:BPMNEdge id="F0_di" bpmnElement="F0"><di:waypoint x="188" y="97"/><di:waypoint x="275" y="97"/></bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge id="F1_di" bpmnElement="F1"><di:waypoint x="395" y="97"/><di:waypoint x="440" y="97"/></bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge id="F2_di" bpmnElement="F2"><di:waypoint x="500" y="133"/><di:waypoint x="500" y="249"/></bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge id="F3_di" bpmnElement="F3"><di:waypoint x="518" y="267"/><di:waypoint x="605" y="267"/></bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge id="F4_di" bpmnElement="F4"><di:waypoint x="725" y="267"/><di:waypoint x="805" y="267"/></bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge id="F5_di" bpmnElement="F5"><di:waypoint x="830" y="292"/><di:waypoint x="830" y="401"/><bpmndi:BPMNLabel><dc:Bounds x="840.0" y="326.0" width="30" height="14"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge id="F6_di" bpmnElement="F6"><di:waypoint x="830" y="401"/><di:waypoint x="830" y="352"/><di:waypoint x="665" y="352"/><di:waypoint x="665" y="303"/></bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge id="F7_di" bpmnElement="F7"><di:waypoint x="855" y="267"/><di:waypoint x="935" y="267"/><bpmndi:BPMNLabel><dc:Bounds x="863.0" y="249.0" width="30" height="14"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge id="F8_di" bpmnElement="F8"><di:waypoint x="1055" y="267"/><di:waypoint x="1100" y="267"/></bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge id="F9_di" bpmnElement="F9"><di:waypoint x="1220" y="267"/><di:waypoint x="1300" y="267"/></bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge id="F10_di" bpmnElement="F10"><di:waypoint x="1325" y="292"/><di:waypoint x="1325" y="401"/><bpmndi:BPMNLabel><dc:Bounds x="1335.0" y="326.0" width="30" height="14"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge id="F11_di" bpmnElement="F11"><di:waypoint x="1325" y="401"/><di:waypoint x="1325" y="352"/><di:waypoint x="1160" y="352"/><di:waypoint x="1160" y="303"/></bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge id="F12_di" bpmnElement="F12"><di:waypoint x="1350" y="267"/><di:waypoint x="1430" y="267"/><bpmndi:BPMNLabel><dc:Bounds x="1358.0" y="249.0" width="30" height="14"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge id="F13_di" bpmnElement="F13"><di:waypoint x="1550" y="267"/><di:waypoint x="1572" y="267"/><di:waypoint x="1572" y="437"/><di:waypoint x="1595" y="437"/></bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge id="F14_di" bpmnElement="F14"><di:waypoint x="1715" y="437"/><di:waypoint x="1738" y="437"/><di:waypoint x="1738" y="607"/><di:waypoint x="1760" y="607"/></bpmndi:BPMNEdge>
+<bpmndi:BPMNEdge id="F15_di" bpmnElement="F15"><di:waypoint x="1880" y="607"/><di:waypoint x="1967" y="607"/></bpmndi:BPMNEdge>
+</bpmndi:BPMNPlane></bpmndi:BPMNDiagram>
+</bpmn:definitions>

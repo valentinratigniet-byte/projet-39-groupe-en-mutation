@@ -1,0 +1,32 @@
+societe,siren,operation,numero,date,pays,categorie,montant_ht_eur,tva_eur,intragroupe
+M,000000018,vente,M-2611-0114,2026-11-16,GB,LB,6373.12,0.00,0
+M,000000018,vente,M-2611-0115,2026-11-20,GB,LB,8669.49,0.00,0
+M,000000018,vente,M-2611-0139,2026-11-02,GB,PS,5000.00,0.00,1
+A,000000026,vente,A-2611-0077,2026-11-30,BE,PS,6400.00,0.00,0
+M,000000018,vente B2C (total du jour),,2026-11-02,FR,LB,2396.97,479.39,0
+M,000000018,vente B2C (total du jour),,2026-11-03,FR,LB,2360.49,472.10,0
+M,000000018,vente B2C (total du jour),,2026-11-04,FR,LB,1611.28,322.26,0
+M,000000018,vente B2C (total du jour),,2026-11-05,FR,LB,857.32,171.46,0
+M,000000018,vente B2C (total du jour),,2026-11-06,FR,LB,2213.54,442.71,0
+M,000000018,vente B2C (total du jour),,2026-11-09,FR,LB,1903.65,380.73,0
+M,000000018,vente B2C (total du jour),,2026-11-10,FR,LB,2315.85,463.17,0
+M,000000018,vente B2C (total du jour),,2026-11-11,FR,LB,1273.36,254.67,0
+M,000000018,vente B2C (total du jour),,2026-11-12,FR,LB,2388.44,477.69,0
+M,000000018,vente B2C (total du jour),,2026-11-13,FR,LB,2122.68,424.54,0
+M,000000018,vente B2C (total du jour),,2026-11-16,FR,LB,2377.74,475.55,0
+M,000000018,vente B2C (total du jour),,2026-11-17,FR,LB,671.08,134.22,0
+M,000000018,vente B2C (total du jour),,2026-11-18,FR,LB,2120.12,424.02,0
+M,000000018,vente B2C (total du jour),,2026-11-19,FR,LB,1330.18,266.04,0
+M,000000018,vente B2C (total du jour),,2026-11-20,FR,LB,961.05,192.21,0
+M,000000018,vente B2C (total du jour),,2026-11-23,FR,LB,2399.65,479.93,0
+M,000000018,vente B2C (total du jour),,2026-11-24,FR,LB,919.29,183.86,0
+M,000000018,vente B2C (total du jour),,2026-11-25,FR,LB,1450.19,290.04,0
+M,000000018,vente B2C (total du jour),,2026-11-26,FR,LB,766.63,153.33,0
+M,000000018,vente B2C (total du jour),,2026-11-27,FR,LB,961.37,192.27,0
+M,000000018,vente B2C (total du jour),,2026-11-30,FR,LB,2269.62,453.92,0
+A,000000026,acquisition de services,INV-U-1101,2026-11-02,GB,PS,10152.93,0.00,1
+A,000000026,acquisition de services,INV-U-1102,2026-11-04,GB,PS,11460.88,0.00,1
+A,000000026,acquisition de services,INV-U-1103,2026-11-13,GB,PS,13828.80,0.00,1
+A,000000026,acquisition de services,INV-U-1104,2026-11-17,GB,PS,10127.83,0.00,1
+A,000000026,acquisition de services,INV-U-1105,2026-11-30,GB,PS,11692.78,0.00,1
+A,000000026,acquisition de services,INV-U-1106,2026-11-30,GB,PS,12710.70,0.00,1
